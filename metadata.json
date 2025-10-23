@@ -1,0 +1,5 @@
+{
+  "name": "Gemini RAG Assistant",
+  "description": "An interactive Retrieval-Augmented Generation (RAG) application. Upload a document, and then ask questions about its content. The app retrieves relevant sections from your document and uses Gemini to generate a comprehensive answer based on the provided text.",
+  "requestFramePermissions": []
+}
